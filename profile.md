@@ -31,3 +31,15 @@ I expect to learn how to use Git and GitHub, build web applications with Django,
 - Technical skills I want to improve: Problem solving, clean code, database design
 - Technologies I want to learn: Django, REST API, Docker, Cloud Deployment
 - Dream Job Position: Full-Stack Developer
+
+## Semester Goals
+
+- Learn Django
+- Learn REST API Development
+- Learn Cloud Deployment
+
+## Portfolio Projects
+
+1. Student Management System
+2. Internship Management System
+3. Inventory Management System
